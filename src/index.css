@@ -1,0 +1,80 @@
+/* ===========================================================================
+   Stili globali: variabili di design, reset e tipografia di base.
+   La palette e i font sono definiti qui una sola volta e riutilizzati
+   in tutti i componenti tramite var(--nome).
+   =========================================================================== */
+
+:root {
+  /* Colori */
+  --color-bg: #ffffff;
+  --color-surface: #f7f7f7;
+  --color-ink: #121212; /* testo/nero principale */
+  --color-muted: #666666; /* testo secondario */
+  --color-rule: #dcdcdc; /* linee sottili di separazione */
+
+  /* Tipografia */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Libre Franklin', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Arial, sans-serif;
+
+  /* Layout */
+  --container-width: 1120px;
+
+  color-scheme: light;
+}
+
+/* --- Reset essenziale --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+/* --- Layout helpers --- */
+
+/* Contenitore centrato con margini laterali coerenti su tutta l'app */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.site-main {
+  min-height: 60vh;
+}
+
+.page {
+  padding-bottom: 2rem;
+}

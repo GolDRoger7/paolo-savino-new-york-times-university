@@ -1,0 +1,31 @@
+.site-footer {
+  margin-top: 3rem;
+  padding: 2.5rem 0;
+  border-top: 3px double var(--color-ink);
+  text-align: center;
+}
+
+.site-footer__logo {
+  font-family: var(--font-serif);
+  font-weight: 900;
+  font-size: 1.5rem;
+  margin: 0 0 0.75rem;
+}
+
+.site-footer__disclaimer {
+  max-width: 560px;
+  margin: 0 auto 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+.site-footer__meta {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin: 0;
+}

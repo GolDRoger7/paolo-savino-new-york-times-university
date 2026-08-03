@@ -1,0 +1,37 @@
+.error-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 480px;
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid var(--color-rule);
+  background: var(--color-surface);
+  font-family: var(--font-sans);
+}
+
+.error-box__text {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 1rem;
+}
+
+.error-box__retry {
+  padding: 0.6rem 1.4rem;
+  border: 1px solid var(--color-ink);
+  background: var(--color-ink);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.error-box__retry:hover {
+  opacity: 0.8;
+}

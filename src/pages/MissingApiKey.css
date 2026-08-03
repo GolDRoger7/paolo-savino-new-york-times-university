@@ -1,0 +1,39 @@
+.apikey {
+  max-width: 640px;
+  padding: 3rem 1rem;
+}
+
+.apikey__title {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  margin: 0 0 1rem;
+}
+
+.apikey__text,
+.apikey__steps {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.apikey__steps {
+  padding-left: 1.25rem;
+}
+
+.apikey__steps li {
+  margin-bottom: 0.75rem;
+}
+
+.apikey code {
+  background: var(--color-surface);
+  border: 1px solid var(--color-rule);
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.apikey a {
+  color: var(--color-ink);
+  font-weight: 600;
+}
