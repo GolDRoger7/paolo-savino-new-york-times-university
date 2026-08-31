@@ -1,4 +1,5 @@
 import { formatLongDate } from '../utils/formatDate'
+import SentryTestButton from './SentryTestButton'
 import './Footer.css'
 
 // Piede pagina con disclaimer: chiarisce che si tratta di un progetto
@@ -16,6 +17,7 @@ export default function Footer() {
         <p className="site-footer__meta">
           © {new Date().getFullYear()} · {formatLongDate()}
         </p>
+        <SentryTestButton />
       </div>
     </footer>
   )
