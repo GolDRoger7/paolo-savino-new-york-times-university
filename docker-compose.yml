@@ -1,0 +1,32 @@
+services:
+  # Ambiente di DEVELOPMENT: Vite dev server con hot reload, codice montato
+  # come volume. Usa il file .env locale (mai committato).
+  frontend-dev:
+    image: node:20-alpine
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "5173:5173"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+    profiles: ["dev"]
+
+  # Ambiente STAGING-like in locale: build di produzione servita da Nginx,
+  # la stessa immagine che verrà pubblicata. Serve a validare la build
+  # prima del push su main.
+  frontend-staging:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_NYT_API_KEY: ${VITE_NYT_API_KEY}
+        VITE_SENTRY_DSN: ${VITE_SENTRY_DSN}
+    ports:
+      - "8080:80"
+    profiles: ["staging"]
+
+volumes:
+  node_modules:
