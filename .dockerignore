@@ -1,0 +1,10 @@
+node_modules
+dist
+docs
+.git
+.env
+.env.local
+.env.*.local
+.claude
+.DS_Store
+npm-debug.log*
