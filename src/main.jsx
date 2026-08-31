@@ -2,8 +2,11 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
 import { NewsProvider } from './context/NewsContext'
+import { initSentry } from './monitoring/sentry'
 import App from './App.jsx'
 import './index.css'
+
+initSentry()
 
 // Punto d'ingresso dell'app.
 // - HashRouter: usa l'hash (#) nell'URL. E' la scelta piu' robusta per
